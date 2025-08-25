@@ -1,1 +1,1 @@
-<img src="gui.gif" alt="GUI" />
+<img src="./assets/gui.gif" alt="GUI" />
